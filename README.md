@@ -24,7 +24,7 @@ Don't forget to check out my active repos.
 
 ### 🌐 Connect With Me
 
-* **My Website:** [yusufyamali.me](https://yusuferdem.dev)
+* **My Website:** [yusuferdem.dev](https://yusuferdem.dev)
 * **LinkedIn:** [linkedin.com/in/yusufyamalı](https://linkedin.com/in/yusufyamalı)
 
 ---
