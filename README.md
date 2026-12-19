@@ -1,36 +1,11 @@
-# Hi there, I'm Yusuf 👋
+![Yusuf Erdem Yamalı, full-stack developer in Eskişehir, Türkiye. An illustrated tram crosses an orange sun.](assets/eskisehir-tram.png)
 
-### A Full Stack Web Developer
+I build web apps and Linux tools for everyday tasks, from updating a café menu to finding a map offline. I studied Management Information Systems at Bursa Uludağ University.
 
-I'm a graduate of Management Information Systems (MIS) from Bursa Uludağ University and a software developer based in Eskişehir, Turkey. I focus on building modern and user-friendly web applications across the stack, with an interest in product engineering and open-source software.
+## Selected work
 
----
+- **[Engelsiz](https://github.com/yusuferdemyamali/engelsiz)** — Turkish Wikipedia, maps of Türkiye, and a local AI assistant in one offline app. *Go · React*
+- **[Menuvilla](https://github.com/yusuferdemyamali/qr-menuvilla)** — Self-hosted QR menus for restaurants and cafés. *Laravel · React*
+- **[StandUp](https://github.com/yusuferdemyamali/standup)** — A fullscreen break reminder for Hyprland. *Rust · GTK4*
 
-### ✨ Skills & Expertise
-
-* **Languages:** Php, Python, C#, JavaScript, Dart
-* **Frameworks:** Laravel, Flutter, ASP.NET, 
-* **Databases:** MySQL, MongoDB
-* **DevOps/Tools:** Docker, Git, CI/CD, 
-* **Cloud:** DigitalOcean, CyberPanel, Plesk
-
----
-
-### Featured project
-
-**Menuvilla** is a self-hostable QR menu platform for restaurants and cafés. It combines server-rendered public menus with an owner dashboard. I built it with Laravel, Blade, Inertia, React, TypeScript, PostgreSQL, Redis, and Docker Compose. The repository is private and requires access.
-
-[Browse my public repositories on GitHub](https://github.com/yusuferdemyamali?tab=repositories).
-
----
-
-### 🌐 Connect With Me
-
-* **My Website:** [yusuferdem.dev](https://yusuferdem.dev)
-* **LinkedIn:** [linkedin.com/in/yusufyamalı](https://linkedin.com/in/yusufyamalı)
-
----
-
-<div align="center">
-  <img src="https://github.com/yusuferdemyamali/yusuferdemyamali/blob/main/thom-yorke-radiohead.gif?raw=true" alt="Thom Yorke Gif" width="auto">
-</div>
+[LinkedIn](https://www.linkedin.com/in/yusufyamal%C4%B1) · [All repositories](https://github.com/yusuferdemyamali?tab=repositories)
